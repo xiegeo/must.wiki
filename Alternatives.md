@@ -42,4 +42,4 @@ https://github.com/mcesar/must 21 starts `date:2022-12-11` Generic error handlin
 
 ### Assertions in unit tests
  
-github.com/stretchr/testify/assert and github.com/stretchr/testify/require are the most commonly used.
+https://github.com/stretchr/testify/assert and https://github.com/stretchr/testify/require are the most commonly used.
