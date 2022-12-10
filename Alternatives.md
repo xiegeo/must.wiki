@@ -26,9 +26,11 @@ https://pkg.go.dev/github.com/gmlewis/advent-of-code-2021/must 5 starts in paren
 
 ## Alternatives that you should use if
 
-### Assertions that can be turned off at compile time. (Found by name search, maybe more popular alternatives exist)
+### Assertions that can be turned off at compile time. 
 
 https://github.com/openacid/must 6 starts `date:2022-12-11` "Design by contract" and support go 1.12
+
+(Found by name search, maybe more popular alternatives exist)
 
 ### defer friendly 
 
