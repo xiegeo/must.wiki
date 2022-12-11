@@ -13,7 +13,7 @@ https://pkg.go.dev/github.com/grailbio/base/must 62 starts in parent `date:2022-
 Pre-generics, no value passthrough.
 Sub-package of a large module.
 
-https://pkg.go.dev/github.com/sapcc/go-bits/must 8 starts `date:2022-12-11`
+https://pkg.go.dev/github.com/sapcc/go-bits/must 8 starts in parent `date:2022-12-11`
 Calls os.Exit(1) instead of panic.
 Sub-package of a large module.
 
