@@ -1,1 +1,6 @@
-Welcome to the must wiki!
+Welcome to the MUST wiki!
+
+## Interesting Resources
+
+Google's style guide on when to use panic 
+https://google.github.io/styleguide/go/best-practices#when-to-panic
